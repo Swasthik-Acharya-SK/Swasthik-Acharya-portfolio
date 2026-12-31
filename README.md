@@ -56,5 +56,5 @@ portfolio/
 - **Dark / Light Mode**: Instant toggle for comfortable viewing.
 - **Responsive Layout**: Pixel-perfect on mobile, tablet, and widescreen displays.
 - **Interactive Project Filter**: Categories for AI/Python, Java/Databases, and Web.
-- **Quick Direct Contact**: Instant links to Email, Phone (+91-9538731859), LinkedIn, and GitHub.
+- **Quick Direct Contact**: Instant links to Email, Phone (+91-8073197298), LinkedIn, and GitHub.
 - **Resume Modal**: Interactive view and printable resume summary.
